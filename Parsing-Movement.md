@@ -24,7 +24,7 @@ class MovementReceiver : IReplayEventSink
 ```
 
 
-## Ability movement
+# Ability movement
 Abilities rely on the standard UE `FRepMovement` for movement replication. Updates arrive as standard export group properties
 
 ```cs
