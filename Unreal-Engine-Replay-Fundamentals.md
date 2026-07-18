@@ -1,0 +1,4 @@
+VALORANT uses Unreal Engines built-in replay system. For a general overview check out [FortniteReplayDecompressor Overview](https://fortnitereplaydecompressor.readthedocs.io/en/latest/overview/)
+
+## VALORANT Payload Transformation
+VALORANT applies a custom payload encryption step after the `ContentBlockHeader`, obfuscating bunch payloads with an algorithm that changes with each game patch. Supporting a new replay version therefore requires reverse-engineering and implementing its version-specific transform before the payloads can be decoded. This project currently includes transforms for VALORANT versions 12.10 and later.
